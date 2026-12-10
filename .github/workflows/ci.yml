@@ -1,7 +1,7 @@
 # Continuous integration.
 #
 # Runs on every pull request and on pushes to main. The PHPCS job enforces the
-# "composer run lint exits 0" invariant documented in CLAUDE.md, which until now
+# "composer run lint exits 0" invariant documented in AGENTS.md, which until now
 # was enforced only by discipline.
 #
 # Action versions are on the Node 24 runtime. ramsey/composer-install@v4 in

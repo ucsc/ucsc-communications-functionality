@@ -57,3 +57,6 @@ node_modules/
 /.phpunit.result.cache
 # Local override of phpunit.xml.dist.
 /phpunit.xml
+
+# CLAUDE local
+CLAUDE.local.md
