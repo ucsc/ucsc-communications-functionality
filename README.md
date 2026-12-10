@@ -120,7 +120,7 @@ first. Commit messages follow [Conventional Commits](https://www.conventionalcom
 the changelog is generated from them.
 
 For architecture notes, known quirks, and the gotchas worth reading before changing
-anything, see [CLAUDE.md](CLAUDE.md). [ROADMAP.md](ROADMAP.md) records the original
+anything, see [AGENTS.md](AGENTS.md). [ROADMAP.md](ROADMAP.md) records the original
 audit items with their causes and fixes.
 
 ## License
